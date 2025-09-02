@@ -1,4 +1,4 @@
-# 1Sept_Stock
+
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
